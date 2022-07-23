@@ -14,7 +14,7 @@ Welcome to the Cardiac-Recorder-74-75- wiki!
 </tr>
 </table>
 
-- [Project Problem Description](https://github.com/Wahidmshafin/Cardiac-Recorder-74-75-/blob/942bed3e1f4f2d3aa3fafefdfe58662280526fef/README.md)
+- [App Description](https://github.com/Wahidmshafin/Cardiac-Recorder-74-75-/blob/942bed3e1f4f2d3aa3fafefdfe58662280526fef/README.md)
 - [Final Product Video Demo](https://raw.githubusercontent.com/CMPUT301F19T09/vibes/master/doc/vibes_demo.mp4)
 - [User Interface Mockup](https://github.com/CMPUT301F19T09/vibes/wiki/User-Interface-Mockup)
 - [Java Docs](https://cmput301f19t09.github.io/vibes/)
