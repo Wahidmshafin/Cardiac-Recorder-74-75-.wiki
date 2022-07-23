@@ -3,8 +3,8 @@ Welcome to the Cardiac-Recorder-74-75- wiki!
 ## Team Members
 <table>
    <tr>
-       <td><img src="https://avatars0.githubusercontent.com/u/12985956?s=400&u=94c55a0477ee3d744e58406b3ad84e2108a5ae76&v=4" width="200"></td>
-       <td><img src="https://avatars2.githubusercontent.com/u/10505172?s=460&v=4" width="200"></td>
+       <td><img src="https://user-images.githubusercontent.com/65916726/180592469-a0493d5b-c27a-4c91-85dd-00c2b28b70c4.jpg" width="200"></td>
+       <td><img src="https://user-images.githubusercontent.com/65916726/180592536-7ac135ed-e28b-4623-9829-1124842060ac.jpg" width="200"></td>
 
    </tr>
 <tr>
