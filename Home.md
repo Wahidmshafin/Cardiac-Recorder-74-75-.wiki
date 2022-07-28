@@ -17,5 +17,5 @@
 - [App Description](https://github.com/Wahidmshafin/Cardiac-Recorder-74-75-/wiki/App-Details)
 - [Final Product Video Demo](https://raw.githubusercontent.com/CMPUT301F19T09/vibes/master/doc/vibes_demo.mp4)
 - [User Interface Mockup](https://github.com/Wahidmshafin/Cardiac-Recorder-74-75-/wiki/Mock-UI)
-- [Java Docs](https://cmput301f19t09.github.io/vibes/)
+- [Java Docs](https://github.com/Wahidmshafin/Cardiac-Recorder-74-75-/tree/master/JavaDoc/com/example/cardiac_recorder)
 - [Credits](https://github.com/Wahidmshafin/Cardiac-Recorder-74-75-/wiki/Credits)
